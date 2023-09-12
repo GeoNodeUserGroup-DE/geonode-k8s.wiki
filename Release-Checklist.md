@@ -5,7 +5,7 @@
 2. Add new version to the version overview table in /README.md 
 3. Update Badge in /README.md
 4. update /charts/geonode/README.md (this happens automatically by the pre-commit)
-**5. DO NOT DELETE FINAL RELEASE BRANCHES**
+5. **DO NOT DELETE FINAL RELEASE BRANCHES**
 **After merge this commit:**
 1. check that github actions [Relase-Charts](https://github.com/zalf-rdm/geonode-k8s/actions/workflows/release.yaml) and [pages-build-deployment](https://github.com/zalf-rdm/geonode-k8s/actions/workflows/pages/pages-build-deployment) finished successfully
 
