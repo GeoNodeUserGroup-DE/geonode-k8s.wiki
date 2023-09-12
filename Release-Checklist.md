@@ -1,7 +1,5 @@
 ## Checklist to create a new release
 
-# The commit
-
 **Create a final release branch like: `release-$version_general_description_of_the_release` with a PR for a new release. The final PR should contain:**
 1. Update Chart.yaml version entry to the new version and edit description writing down geonode/geoserver target versions
 2. Add new version to the version overview table in /README.md 
