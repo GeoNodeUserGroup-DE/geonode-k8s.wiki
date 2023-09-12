@@ -4,7 +4,7 @@
 1. Update Chart.yaml version entry to the new version and edit description writing down geonode/geoserver target versions
 2. Add new version to the version overview table in /README.md 
 3. Update Badge in /README.md
-
+4. update /charts/geonode/README.md (this happens automatically by the pre-commit)
 **After merge this commit:**
 1. check that github actions [Relase-Charts](https://github.com/zalf-rdm/geonode-k8s/actions/workflows/release.yaml) and [pages-build-deployment](https://github.com/zalf-rdm/geonode-k8s/actions/workflows/pages/pages-build-deployment) finished successfully
 
