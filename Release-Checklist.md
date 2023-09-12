@@ -12,4 +12,5 @@ NAME                    CHART VERSION   APP VERSION     DESCRIPTION
 geonode/geonode-k8s     4.1.0                           Helm Chart for Geonode a web-based application ...
 geonode/geonode-k8s     1.0.0                           Helm Chart for Geonode a web-based application ...
 ```
-
+6. Create github release like [1.0.0](https://github.com/zalf-rdm/geonode-k8s/releases/tag/1.0.0)
+  * use auto generation but, add PRs with your own words inside the changelog, not the issue description
