@@ -16,6 +16,7 @@
   * check latest release
 2. check if new version appears in helm repo with:
   * add helm repo with `helm repo add geonode-k8s https://zalf-rdm.github.io/geonode-k8s/`
+  * if you already have added the repo before run a `helm repo update` to update repo
   * then check for available version with `helm search repo https://zalf-rdm.github.io/geonode-k8s/ --versions` output must be something like:
 ```
 NAME                    CHART VERSION   APP VERSION     DESCRIPTION                                       
