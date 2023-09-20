@@ -12,9 +12,9 @@
 1. check that github actions [Relase-Charts](https://github.com/zalf-rdm/geonode-k8s/actions/workflows/release.yaml) and [pages-build-deployment](https://github.com/zalf-rdm/geonode-k8s/actions/workflows/pages/pages-build-deployment) finished successfully
 
 **When everything looks good so far:**
-1. Create github release like [1.0.0](https://github.com/zalf-rdm/geonode-k8s/releases/tag/1.0.0)
-  * use auto generation but, add PRs with your own words inside the changelog, not the issue description
-  * check latest release
+1. check if release is created [geonode-k8s-1.0.2](https://github.com/zalf-rdm/geonode-k8s/releases/tag/geonode-k8s-1.0.2)
+  * maybe edit release notes
+
 2. check if new version appears in helm repo with:
   * add helm repo with `helm repo add geonode-k8s https://zalf-rdm.github.io/geonode-k8s/`
   * if you already have added the repo before run a `helm repo update` to update repo
