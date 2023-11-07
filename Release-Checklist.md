@@ -1,17 +1,16 @@
 ## Checklist to create a new release
 
-**Create a final release branch like: `$release` with a PR for a new release. The final PR should contain:**
+**I) Create a final release branch like: `$release` with a PR for a new release. The final PR should contain:**
 1. Update Chart.yaml version entry to the new version and edit description writing down geonode/geoserver target versions
 2. Add new version to the version overview table in /README.md 
 3. Update Badge in /README.md
 4. Go through all docs/ files and check if they are still up to date, with the changes comming to this release, if not **UPDATE DOCS**
 5. update /charts/geonode/README.md (this happens automatically by the pre-commit)
-6. **DO NOT DELETE FINAL RELEASE BRANCHES**
 
-**After merge this commit:**
+**II) After merge this commit:**
 1. check that github actions [Relase-Charts](https://github.com/zalf-rdm/geonode-k8s/actions/workflows/release.yaml) and [pages-build-deployment](https://github.com/zalf-rdm/geonode-k8s/actions/workflows/pages/pages-build-deployment) finished successfully
 
-**When everything looks good so far:**
+**III) When everything looks good so far:**
 1. check if release is created [geonode-k8s-1.0.2](https://github.com/zalf-rdm/geonode-k8s/releases/tag/geonode-k8s-1.0.2)
   * maybe edit release notes
 
